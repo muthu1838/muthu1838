@@ -2,136 +2,237 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D0D0F,50:7F1D1D,100:E53935&text=MUTHU%20MARIAPPAN&fontColor=FFFFFF&fontSize=40&fontAlignY=40&animation=fadeIn" width="100%" alt="Muthu Mariappan"/>
+<a href="https://github.com/muthu1838">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&text=MUTHU%20MARIAPPAN&fontSize=48&fontColor=ffffff&color=0:09090B,40:450A0A,75:991B1B,100:EF4444&stroke=EF4444&strokeWidth=1&animation=twinkling&desc=FULL%20STACK%20DEVELOPER%20%7C%20MERN%20%7C%20REACT%20NATIVE&descSize=14&descAlignY=72" alt="Animated developer banner"/>
+</a>
 
-### Full Stack Developer · MERN · React Native
-
-Building modern web applications and cross-platform mobile experiences.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=FF4D4D&center=true&vCenter=true&width=700&lines=Building+Digital+Experiences;MERN+Stack+Developer;React+Native+Mobile+Developer;Exploring+AI+%26+Cloud+Technologies;Turning+Ideas+Into+Reality" alt="Typing animation"/>
 
 <br/>
 
 <a href="https://github.com/muthu1838">
-<img src="https://komarev.com/ghpvc/?username=muthu1838&style=flat-square&color=E53935&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=muthu1838&style=for-the-badge&color=991B1B&label=PROFILE+VIEWS"/>
 </a>
-&nbsp;
 <a href="https://github.com/muthu1838?tab=followers">
-<img src="https://img.shields.io/github/followers/muthu1838?style=flat-square&color=E53935&label=FOLLOWERS" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/muthu1838?style=for-the-badge&color=DC2626&label=FOLLOWERS"/>
 </a>
-
-</div>
-
----
-
-## About Me
-
-I'm a **Full Stack Developer** specializing in the MERN stack and React Native mobile application development.
-
-I enjoy transforming ideas into practical digital products, building responsive interfaces, developing scalable backend systems and delivering end-to-end applications.
-
-- Full Stack Developer with **1+ year of IT experience**
-- Developing web applications using React.js, Node.js and Express.js
-- Building cross-platform mobile applications with React Native
-- Experienced in PHP, WordPress and custom website development
-- AWS Certified Solutions Architect – Associate
-- Interested in AI integrations, LLMs and modern software architecture
-
-Currently exploring **Next.js, AI-powered applications, cloud technologies and scalable application development.**
-
----
-
-## Tech Stack
-
-**Frontend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap" alt="Frontend technologies"/>
-</p>
-
-**Backend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,wordpress,java" alt="Backend technologies"/>
-</p>
-
-**Database & Cloud**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,aws" alt="Database and cloud technologies"/>
-</p>
-
-**Tools & Platforms**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,figma" alt="Development tools"/>
-</p>
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muthu1838&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=E53935&icon_color=FF6B6B&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthu1838&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=E53935&text_color=E5E7EB&langs_count=6" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=muthu1838&hide_border=true&background=0D0D0F&ring=E53935&fire=FF6B6B&currStreakLabel=E53935&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=858585" alt="GitHub streak"/>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-E53935?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muthu-mariappan-p-942a4828a/)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/muthu1838)
 
 </div>
 
 ---
 
-## Contribution Activity
+<div align="center">
+
+### `01 / WHO AM I`
+
+</div>
+
+## 👨‍💻 About Me
+
+```javascript
+const muthu = {
+    role: "Full Stack Developer",
+    experience: "1+ Year",
+    specialization: ["MERN Stack", "React Native"],
+    frontend: ["React.js", "Next.js", "JavaScript", "TypeScript"],
+    backend: ["Node.js", "Express.js", "PHP"],
+    database: ["MongoDB", "MySQL", "Supabase"],
+    mobile: ["React Native", "Expo"],
+    cloud: ["AWS"],
+    certification: "AWS Solutions Architect Associate",
+    interests: ["AI", "LLMs", "Cloud", "System Design"],
+    mindset: "Always Building. Always Learning."
+};
+```
+
+I build modern web applications, mobile experiences and backend systems. I enjoy solving real-world problems through clean architecture, intuitive UI/UX and scalable technologies.
+
+---
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muthu1838&bg_color=0D0D0F&color=E5E7EB&line=E53935&point=FF6B6B&area=true&hide_border=true" width="100%" alt="Contribution activity"/>
+### `02 / TECHNOLOGY ECOSYSTEM`
+
+## ⚡ Technologies I Work With
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap&theme=dark" alt="Frontend technology icons"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,wordpress,java&theme=dark" alt="Backend technology icons"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,aws&theme=dark" alt="Database and cloud icons"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,figma&theme=dark" alt="Development tools"/>
 
 </div>
 
 ---
 
-## Contribution Snake
+<div align="center">
+
+### `03 / MY DEVELOPER WORKFLOW`
+
+## 🧩 How I Build
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 🎨
+
+**01**
+
+UI / UX
+
+<sub>Design & Experience</sub>
+
+</td>
+<td align="center" width="25%">
+
+### ⚛️
+
+**02**
+
+Frontend
+
+<sub>React & Next.js</sub>
+
+</td>
+<td align="center" width="25%">
+
+### ⚙️
+
+**03**
+
+Backend
+
+<sub>APIs & Architecture</sub>
+
+</td>
+<td align="center" width="25%">
+
+### ☁️
+
+**04**
+
+Deployment
+
+<sub>Cloud & Delivery</sub>
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/muthu1838/muthu1838/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+### `04 / GITHUB INSIGHTS`
+
+## 📊 Developer Statistics
+
+<a href="https://github.com/muthu1838">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muthu1838&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=FF4D4D&icon_color=FF4D4D&text_color=E5E7EB&rank_icon=github"/>
+</a>
+<a href="https://github.com/muthu1838">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthu1838&layout=compact&hide_border=true&bg_color=0D0D0F&title_color=FF4D4D&text_color=E5E7EB&langs_count=8"/>
+</a>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=muthu1838&theme=dark&hide_border=true&background=0D0D0F&ring=EF4444&fire=FF4D4D&currStreakLabel=FF4D4D"/>
 
 </div>
 
 ---
 
-## Certification
-
 <div align="center">
 
-<img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS certification"/>
+### `05 / CONTRIBUTION MATRIX`
+
+## 🐍 My Coding Journey
+
+<img src="https://raw.githubusercontent.com/muthu1838/muthu1838/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## Connect With Me
+<div align="center">
+
+### `06 / ACTIVITY TIMELINE`
+
+## 📈 Development Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=muthu1838&bg_color=0D0D0F&color=E5E7EB&line=EF4444&point=FF7777&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+</div>
+
+---
 
 <div align="center">
+
+### `07 / ACHIEVEMENTS`
+
+## 🏆 GitHub Trophies
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=muthu1838&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `08 / CERTIFICATION`
+
+<img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `09 / BEYOND THE CODE`
+
+## 💭 Developer Philosophy
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="85%" alt="Random developer quote"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🤝 Let's Connect
 
 <a href="https://www.linkedin.com/in/muthu-mariappan-p-942a4828a/">
-<img src="https://img.shields.io/badge/LinkedIn-E53935?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-E53935?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/muthu1838">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Building. Learning. Improving.**
+**Thanks for visiting my profile!**
 
-*Turning ideas into digital experiences.*
+`CODE` · `CREATE` · `INNOVATE`
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0F,50:7F1D1D,100:E53935&height=100&section=footer" width="100%" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:EF4444,50:7F1D1D,100:09090B"/>
 
 </div>
